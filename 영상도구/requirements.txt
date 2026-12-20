@@ -1,0 +1,14 @@
+# Python 3.12, 64-bit
+av==19.0.2
+imageio-ffmpeg==0.8.2
+matplotlib==3.11.1
+numpy==2.5.1
+onnxruntime==1.32.0
+opencv-python==5.0.0.93
+pillow==13.0.0
+praat-parselmouth==0.4.7
+scipy==1.18.1
+skia-python==144.1
+soundfile==0.14.0
+supertonic==1.3.1
+sympy==1.14.0

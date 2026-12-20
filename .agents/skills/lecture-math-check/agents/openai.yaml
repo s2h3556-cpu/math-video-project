@@ -1,0 +1,4 @@
+interface:
+  display_name: "수학 강의 검산"
+  short_description: "식 변형에 따른 정의역 누락과 방정식의 해 변화를 자동 검산"
+  default_prompt: "$lecture-math-check 스킬로 강의 풀이의 등식과 해를 검산해 줘."

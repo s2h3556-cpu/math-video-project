@@ -1,0 +1,4 @@
+interface:
+  display_name: "손그림 수학 강의"
+  short_description: "종이 위에 그림과 수식을 단계별로 펼치는 한국어 수학 강의 제작"
+  default_prompt: "$math-sketch-lecture로 등차수열의 합을 설명하는 손그림 수학 강의 콘티를 만들어 줘."

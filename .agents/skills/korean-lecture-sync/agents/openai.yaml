@@ -1,0 +1,4 @@
+interface:
+  display_name: "한국어 강의 음성·자막 동기화"
+  short_description: "한국어 낭독과 화면 수식을 분리하고 실측 길이로 자막과 장면을 정렬"
+  default_prompt: "$korean-lecture-sync 스킬로 한국어 강의 대본에 맞춰 음성과 자막을 만들어 줘."

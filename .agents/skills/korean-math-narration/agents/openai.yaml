@@ -1,0 +1,4 @@
+interface:
+  display_name: "한국어 수학 내레이션"
+  short_description: "한국어 수학 강의의 목소리와 말투를 비교하고 음성을 생성합니다"
+  default_prompt: "$korean-math-narration 스킬로 이 대사를 부드러운 한국어 내레이션으로 만들어 줘."

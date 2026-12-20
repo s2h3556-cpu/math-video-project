@@ -1,0 +1,46 @@
+# Machine-local state and private inputs
+/.venv*/
+/.video/
+/tmp/
+/private/
+/교재/
+/원본 사진/
+.env
+.env.*
+*.local.*
+*.pdf
+*.hwpx
+*.hwp
+*.psd
+*.pem
+*.key
+credentials*.json
+client_secret*.json
+token*.json
+cookies*.txt
+auth.json
+.codex/
+*.onnx
+*.safetensors
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.part
+*.zip
+*.bak
+# Published MP4s are stored in GitHub Releases. Keep the short visual reference in Git.
+*.mp4
+!/스킬 검증/1부터 5까지의 합.mp4
+*.wav
+*.mp3
+/*/제작/qa/
+/*/제작/request.json
+/*/제작/voice_young/
+/*/제작/voice_warm/
+/TTS 목소리 비교/*
+!/TTS 목소리 비교/기준.md

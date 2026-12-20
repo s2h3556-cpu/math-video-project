@@ -1,0 +1,22 @@
+{
+  "01-decimals.mp4": {
+    "file": "끝나는 소수의 비밀/끝나는 소수의 비밀.mp4",
+    "size": 209587678,
+    "sha256": "1a12018e3e409c4db3e97363138a4b813eab549bd3b0b46df39a9a1d2b833909"
+  },
+  "02-exponents.mp4": {
+    "file": "지수법칙과 단항식/지수법칙과 단항식.mp4",
+    "size": 233393530,
+    "sha256": "294d5a85fa6b927cfab4b229e614e9d0ff3ce4c1cf91d5bf2fea4c092ad2c90d"
+  },
+  "03-polynomials.mp4": {
+    "file": "다항식 계산/다항식 계산.mp4",
+    "size": 207181351,
+    "sha256": "39a7fed9aac934ea9dc10d372ef2af5b425f1f88cbe176bf3ce70046dc2044bc"
+  },
+  "04-square-quiz.mp4": {
+    "file": "다항식 계산/쇼츠_어디까지 제곱할까.mp4",
+    "size": 13082470,
+    "sha256": "c19401cd7d2d9646e347c9a6a98e30794ab59e3ca3fc56324c92b73ed7cfd6e3"
+  }
+}

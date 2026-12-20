@@ -1,0 +1,22 @@
+from movie import *
+p=Movie(1920,1080);p.start()
+p.push(0,0)
+p.person(310,834,1.66,1.1,'ask',('down','point'),(1,-.5),.54,-6,0,-47)
+p.cat(1385,839,1.135,.73,'wow',('think','down'),(-1,-.63),.3,8,0,-20)
+p.photo(1396,203,232,11)
+p.strokes(1262,66,.9,-52,A)
+p.eq('a^3÷a^5=a^{!-2}',863,180,125,C,1,721)
+p.mark(1120,121,67,55,1,R)
+def headline(word,x,y,w,col):
+ size=round(w/ft(bold,100).measureText(word)*100)
+ f=ft(bold,size);metrics=f.getMetrics()
+ X=x-f.measureText(word)/2;Y=y-(metrics.fAscent+metrics.fDescent)/2
+ p.c.drawString(word,X,Y+4,f,paint('fff9e8',18))
+ p.c.drawString(word,X,Y,f,paint(col))
+headline('지수를 뺐더니',870,374,733,'243f68')
+p.line('M555 655 Q851 610 1190 625','f5c753',52,.78,4.8)
+headline('마이너스?',876,565,676,'b43e27')
+p.end()
+p.finish()
+cv2.imencode('.jpg',p.pixels[:,:,:3],[1,95])[1].tofile('../썸네일.jpg')
+cv2.imwrite('qa/thumb.jpg',cv2.resize(p.pixels,(800,450),interpolation=cv2.INTER_AREA))
