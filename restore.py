@@ -1,4 +1,4 @@
-"""다른 기기에서 작은 수학 이야기 작업 환경과 영상을 복원한다."""
+"""다른 기기에서 작은 수학 이야기 작업 환경을 복원한다."""
 from pathlib import Path
 import argparse
 import hashlib
@@ -128,8 +128,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--videos", action="store_true", help="완성 MP4 네 편도 복원")
     parser.add_argument("--videos-only", action="store_true", help="완성 MP4만 받기")
-    parser.add_argument("--tts", action="store_true", help="새 강의 합성용 Supertonic 3 모델 설치")
-    parser.add_argument("--check", action="store_true", help="검산과 대표 장면 렌더링")
+    parser.add_argument("--tts", action="store_true", help="이전 편 재현용 Supertonic 3 모델 설치")
+    parser.add_argument("--check", action="store_true", help="기준 자료와 예시 수식 검증")
+    parser.add_argument("--local-audio", action="store_true", help="로컬 보관 음성 복원")
     args = parser.parse_args()
     if sys.version_info < (3, 11):
         raise SystemExit("Python 3.12 권장. 3.11 이상으로 실행하세요.")
@@ -140,20 +141,17 @@ def main():
         setup()
         raise SystemExit(subprocess.call([str(PY), "-X", "utf8", str(Path(__file__).resolve()),
                                          *sys.argv[1:]], cwd=ROOT))
-    if not EPISODES:
-        raise SystemExit("강의 보관 파일이 없습니다. 저장소 전체를 복제하세요.")
-    for episode in EPISODES:
-        restore_audio(episode)
+    if args.local_audio:
+        for episode in EPISODES:
+            restore_audio(episode)
     if args.videos:
         videos()
     if args.check:
-        for episode in EPISODES:
-            work = ROOT / episode / "제작"
-            for script in ("verify_math.py", "checkmath.py"):
-                if (work / script).exists():
-                    subprocess.run([sys.executable, "-X", "utf8", script], cwd=work, check=True)
-            subprocess.run([sys.executable, "-X", "utf8", str(TOOLS / "preview_check.py")],
-                           cwd=work, check=True)
+        for name, digest in read_json(TOOLS / "references.json").items():
+            if sha256(ROOT / name) != digest:
+                raise SystemExit(f"기준 자료 불일치 {name}")
+        subprocess.run([sys.executable, "-X", "utf8", "verify_math.py"],
+                       cwd=ROOT / "참고자료" / "다항식 계산", check=True)
     if args.tts:
         prepare_tts()
     print("복원 완료", flush=True)

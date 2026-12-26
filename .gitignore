@@ -33,14 +33,45 @@ Desktop.ini
 *.part
 *.zip
 *.bak
-# Published MP4s are stored in GitHub Releases. Keep the short visual reference in Git.
-*.mp4
-!/스킬 검증/1부터 5까지의 합.mp4
-*.wav
-*.mp3
-/*/제작/qa/
-/*/제작/request.json
-/*/제작/voice_young/
-/*/제작/voice_warm/
+# Only shared project paths are eligible for version control.
+/*
+!/.gitignore
+!/.gitattributes
+!/AGENTS.md
+!/README.md
+!/restore.py
+!/.agents/
+!/영상도구/
+!/참고자료/
+!/캐릭터/
+!/스킬 검증/
+!/작은 수학 이야기/
+!/TTS 목소리 비교/
 /TTS 목소리 비교/*
 !/TTS 목소리 비교/기준.md
+/작은 수학 이야기/*
+!/작은 수학 이야기/유입과 시청 시간 개선안.md
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.jpg
+*.jpeg
+*.png
+*.webp
+!/스킬 검증/1부터 5까지의 합.mp4
+!/참고자료/연립일차방정식/가감법_세점_확인용.mp4
+!/참고자료/썸네일/끝나는 소수의 비밀.jpg
+!/참고자료/썸네일/지수법칙과 단항식.jpg
+!/참고자료/세 원의 반지름/썸네일.jpg
+!/참고자료/세 원의 반지름/커뮤니티.png
+!/캐릭터/메인/영상 기준.png
+!/작은 수학 이야기/프로필.png
+!/작은 수학 이야기/배너.jpg
+!/.agents/skills/voxcpm/assets/lecture-01.flac
+!/.agents/skills/voxcpm/assets/lecture-b.flac
+qa/
